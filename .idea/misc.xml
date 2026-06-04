@@ -3,4 +3,5 @@
   <component name="Black">
     <option name="sdkName" value="Python 3.14 (linker_ml_v1)" />
   </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="WSL (Ubuntu): (/home/snowsxia/miniconda/envs/linker_ml/bin/python)" project-jdk-type="Python SDK" />
 </project>
